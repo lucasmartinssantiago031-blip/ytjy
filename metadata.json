@@ -1,0 +1,6 @@
+{
+  "name": "Instagram",
+  "description": "Aplicativo estilo Instagram completo com feed, stories, reels, explora, mensagens diretas (DMs), criador de posts com filtros e IA para legendas.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
